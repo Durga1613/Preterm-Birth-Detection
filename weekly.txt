@@ -1,0 +1,11 @@
+Copy the block below for each report. Use a different week number each time.
+Only reports with a title appear on the website. Leave unused fields empty.
+
+## 1
+Title:
+Dates:
+Work:
+Results:
+Feedback:
+Next:
+Link:
